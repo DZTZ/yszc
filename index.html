@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>虚幻收藏夹 隐私权政策</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    h2 {
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+      margin-top: 30px;
+      color: #34495e;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f4f4f4;
+    }
+
+    .note {
+      background-color: #f9f9f9;
+      border-left: 5px solid #3498db;
+      padding: 15px;
+      margin: 15px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🔒 隐私权政策</h1>
+
+  <p><strong>生效日期：</strong> [2025 年 11 月 28 日]</p>
+
+  <p>“虚幻收藏夹”是一款专为 Fab.com (Unreal Engine 资产市场) 设计的收藏工具]。本政策解释了我们在您使用“虚幻收藏夹”时如何收集、使用和保护您的信息。</p>
+
+  <h2>1. 我们收集的信息及使用目的</h2>
+
+  <p>我们仅收集为提供扩展程序核心功能所必需的信息。</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>收集的数据</th>
+        <th>收集方式/权限</th>
+        <th>使用目的</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>收藏书签数据</strong></td>
+        <td><code>chrome.storage.sync</code></td>
+        <td>用于在您登录的不同设备之间<strong>同步</strong>您的收藏记录，包括 URL、标题和用户自定义数据。</td>
+      </tr>
+      <tr>
+        <td><strong>本地偏好设置</strong></td>
+        <td><code>chrome.storage.local</code></td>
+        <td>用于<strong>本地存储</strong>临时数据和设置，例如您添加收藏时页面的临时信息，以加快您的操作体验。</td>
+      </tr>
+      <tr>
+        <td><strong>当前标签页信息</strong> (URL, 标题, 缩略图等)</td>
+        <td><code>activeTab</code></td>
+        <td>用于在您点击扩展程序图标或使用快捷键时，快速获取当前页面的信息，以便您<strong>一键添加收藏</strong>。</td>
+      </tr>
+      <tr>
+        <td><strong>Fab.com 页面内容</strong></td>
+        <td><code>scripting</code>, 主机权限 <code>*.fab.com</code></td>
+        <td>用于向 Fab.com
+          网页<strong>注入内容脚本</strong>（<code>fab-inject.js</code>），以自动抓取资产信息（如标题、缩略图、描述等），并添加一键收藏按钮。<strong>数据仅在本地处理。</strong>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>扩展程序操作状态</strong></td>
+        <td><code>notifications</code></td>
+        <td>用于在您成功添加收藏后，向您发送<strong>桌面通知</strong>，提供即时的操作反馈。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 数据的存储和安全</h2>
+
+  <ul>
+    <li><strong>数据存储位置：</strong> 您的收藏书签数据通过 <code>chrome.storage.sync</code> 存储在您的 Google 账户下，并受到 Google
+      的安全措施保护。其他临时数据或页面内容抓取信息仅存储在您的本地浏览器中。</li>
+    <li><strong>数据传输安全：</strong> “虚幻收藏夹”在与任何外部服务通信时，均使用安全加密协议（HTTPS）进行传输。</li>
+    <li><strong>数据出售：</strong> <strong>我们不会出售、出租或交易用户的个人数据。</strong></li>
+  </ul>
+
+  <h2>3. 数据的共享和披露</h2>
+
+  <p>“虚幻收藏夹”<strong>不会</strong>与任何第三方服务（例如：分析工具或广告网络）共享您的任何个人数据或浏览活动信息。我们收集的所有数据仅用于扩展程序的功能目的。</p>
+
+  <p>我们仅在以下情况可能会披露信息：</p>
+  <ul>
+    <li>在遵守法律要求、法院传票或政府调查时。</li>
+  </ul>
+
+  <h2>4. 用户的控制权和选择</h2>
+
+  <ul>
+    <li><strong>数据管理：</strong> 由于您的收藏数据存储在您的 Google 账户下，您可以通过访问“虚幻收藏夹”的管理页面或直接在浏览器中管理您的同步数据。</li>
+    <li><strong>数据删除：</strong> 卸载“虚幻收藏夹”将停止所有数据收集和同步。清除您的 Chrome 浏览器数据，或在扩展程序设置中删除您的同步数据，即可删除您存储的所有数据。</li>
+  </ul>
+
+  <h2>5. 政策变更和联系我们</h2>
+
+  <ul>
+    <li><strong>政策更新：</strong> 我们可能会更新本隐私权政策以反映功能的变更。任何重大变更都将在扩展程序更新日志中通知，并在此页面上发布新的政策版本。</li>
+    <li><strong>联系方式：</strong> 如果您对本隐私权政策有任何疑问，请通过以下方式联系我们：
+      <br><strong>电子邮件：</strong> 1310167434@qq.com
+    </li>
+  </ul>
+
+
+</body>
+
+</html>
